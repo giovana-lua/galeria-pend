@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: darkcyan;
+    color: white;
+    padding-block: 8px;
+}
+
+.galeria {
+    display: columns;
+    columns: 3;
+}
+
+.galeria img {
+    width: 100%;
+    padding-block: 4;
+    border-radius: 10px;
+    box-shadow: 0 0 16px cyan;
+}
